@@ -4,7 +4,7 @@
 
 \*\*Project lead:\*\* Dan Huynh  
 
-\*\*Repo:\*\* <YOUR\_GITHUB\_REPO\_URL>
+\*\*Repo:\*\* https://github.com/danchuynh22/ai-redteam-fall25
 
 
 
